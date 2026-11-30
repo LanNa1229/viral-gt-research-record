@@ -42,7 +42,7 @@ Figure numbers follow manuscript **v1.5 (2026-10-27)**. The index links to publi
 | 5. Embedding analysis of viral GT-associated loci | **Figure 7A** · Candidate-screening histogram | [Related screening workflow](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/workflows/viral_gt_candidate_selection/README.md). |
 | 5. Embedding analysis of viral GT-associated loci | **Figure 7B** · Taxonomic distribution | [242-genome Sankey workflow](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/workflows/viral_gt_sankey_visualization/README.md) · [Source tables and figure exports on Zenodo](https://doi.org/10.5281/zenodo.23706595). |
 | 5. Embedding analysis of viral GT-associated loci | **Figure 7C** · Viral communities and reference glycan chemotypes | [Figure package](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/results/WP07_main_figure7C/README.md) · [Reproduction instructions](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/results/WP07_main_figure7C/REPRODUCTION.md). The package includes the unified source table and PDF, SVG, and PNG exports. |
-| 5. Embedding analysis of viral GT-associated loci | **Figure 7D** · Cluster 7 neighborhood comparisons | Manual analysis |
+| 5. Embedding analysis of viral GT-associated loci | **Figure 7D** · Cluster 7 neighborhood comparisons | [Analysis package](results/Cluster7_comparative_genomic_architecture/README.md) · [Figure and source data](results/Cluster7_comparative_genomic_architecture/07_figure_rendering/README.md) |
 
 ### Supplementary figures
 
