@@ -93,6 +93,10 @@ Current work packages include:
 | WP12 | Manuscript claims, figures, tables, and biological interpretation |
 | WP13 | Wet-lab validation candidate selection and experimental design |
 
+### Figure 7D comparative genomic architecture
+
+[Cluster 7 comparative genomic architecture](results/Cluster7_comparative_genomic_architecture/README.md) documents the cyanophage and giant-virus analyses, source data, and figure rendering. The historical artwork is labeled Figure 3D.
+
 ## 4. Repository architecture
 
 ```text
