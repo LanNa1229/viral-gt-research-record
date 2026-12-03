@@ -59,6 +59,7 @@ Figure numbers follow manuscript **v1.5 (2026-10-27)**. The index links to publi
 | 4. DNA-associated Cluster 8 loci | **Figures S12–S17** · Precursor chemistry and structural annotations | Manual analysis |
 | 5. Embedding analysis of viral GT-associated loci | **Figure S18** · Joint embedding and global communities | [Supplementary embedding package](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/results/WP07_supplementary_global_BGC_embedding/README.md). |
 | 5. Embedding analysis of viral GT-associated loci | **Figure S19** · Reference saccharide chemotypes | [Chemotype package](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/results/WP07_reference_saccharide_chemotype_analysis/README.md). Its README uses the earlier label “Supplementary Figure 2.” |
+| Results cross-reference pending | **ChmA supplementary figure (number pending)** · ChmA comparison in phiRSL1 | Panel A: sequence homology. Panel B: structural similarity. Figure PDF, source data, and workflow links pending. |
 
 ## 1. Purpose
 
