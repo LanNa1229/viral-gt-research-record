@@ -3,6 +3,8 @@
 **Project:** AI-driven viral glycosyltransferase discovery and viral glycan biosynthetic loci  
 **Repository initialized:** 2026-07-23  
 
+**[Find and download figure files by section](figures/README.md)** · [Manuscript index](#manuscript-sections-and-figure-data)
+
 ## 0. Overview 
 
 
@@ -29,6 +31,8 @@ and reconstruct potential glycan biosynthesis pathways.
 
 Figure numbers follow manuscript **v1.5 (2026-10-27)**. The index links to public source data, figure exports, and workflows where available. Some panels were assembled manually. For those panels, source materials may include data tables, structure files, or editable figure files.
 
+[Open the download guide for artwork and source tables](figures/README.md)
+
 ### Main figures
 
 | Results section | Figure | Linked materials |
@@ -54,7 +58,8 @@ Figure numbers follow manuscript **v1.5 (2026-10-27)**. The index links to publi
 | 1. Structure-guided discovery of viral GT candidates | **Figure S4** · Singleton length and confidence | [Figure folder](workflows/WP01_section1/by_figure/singleton_length_and_confidence/) |
 | 2. Viral GTs across the GT-A structural landscape | **Figure S5** · CAZy-family organization | [Network and placement workflow](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/workflows/WP02_global_SSN_leiden_viral_placement/README.md) (upstream data). |
 | 2. Viral GTs across the GT-A structural landscape | **Figure S6A/B** · GT31 and R699 comparisons | [S6A GT31 core workflow](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/workflows/WP06_GT31_conservation/README.md) · [S6B R699 core-mapping archive](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/workflows/WP06_R699_dual_context/README.md). The R699 archive documents missing inputs and outputs for the core-mapping analysis. |
-| 2. Viral GTs across the GT-A structural landscape | **Figures S7–S8** · C027 and Cluster 7 phylogenies | [S8 Cluster 7 FoldTree archive](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/analysis/cluster7/FoldTree_v1/README.md) contains trees and distance matrices. |
+| 2. Viral GTs across the GT-A structural landscape | **Figure S7** · C027 phylogeny | Source file location unverified |
+| 2. Viral GTs across the GT-A structural landscape | **Figure S8** · Cluster 7 phylogeny | [S8 Cluster 7 FoldTree archive](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/analysis/cluster7/FoldTree_v1/README.md) contains trees and distance matrices. |
 | 3. Cluster 8 structural conservation and genomic context | **Figures S9–S11** · Cluster 8 clustering and alignments | Manual analysis |
 | 4. DNA-associated Cluster 8 loci | **Figures S12–S17** · Precursor chemistry and structural annotations | Manual analysis |
 | 5. Embedding analysis of viral GT-associated loci | **Figure S18** · Joint embedding and global communities | [Supplementary embedding package](https://github.com/LanNa1229/viral-gt-research-record/blob/c4d46eb5ece3b399225aaaee7d60ef30e506461e/results/WP07_supplementary_global_BGC_embedding/README.md). |
@@ -100,48 +105,16 @@ Current work packages include:
 
 ## 4. Repository architecture
 
-```text
-.
-├── README.md
-├── CONTRIBUTIONS.md
-├── PROJECT_TIMELINE.md
-├── CREDIT_CONTRIBUTION_LEDGER.tsv
-├── CLAIM_FIGURE_EVIDENCE_MATRIX.tsv
-├── DATA_TRANSFER_MANIFEST.tsv
-├── .gitignore
-├── .gitattributes
-├── notebooks/
-│   ├── template/
-│   ├── active/
-│   ├── completed/
-│   └── retrospective/
-├── src/
-├── workflows/
-├── configs/
-├── metadata/
-│   ├── schemas/
-│   ├── curated/
-│   └── manifests/
-├── data/
-├── results/
-│   ├── tables/
-│   ├── networks/
-│   ├── structures/
-│   └── logs/
-├── figures/
-│   ├── source/
-│   ├── panels/
-│   ├── final/
-│   └── figure_manifests/
-├── manuscript_claims/
-├── reports/
-├── environment/
-├── archive_manifests/
-├── retrospective_records/
-├── transfer_manifests/
-├── docs/
-└── scripts/
-```
+| Directory | Contents |
+| --- | --- |
+| [figures](figures/) | Download guide by manuscript section, figure artwork and reference atlas plots |
+| [workflows](workflows/) | Section 1 figure folders, structural analyses, heatmap and viral locus workflows |
+| [results](results/) | Analysis outputs, source tables and figure packages for 7C, 7D, S18 and S19 |
+| [analysis](analysis/) · [supplementary analyses](supplementary_analyses/) | Cluster 7 phylogeny and additional analyses |
+| [scripts](scripts/) · [environment](environment/) | Archived scripts, reproduction utilities and software environments |
+| [data](data/) · [metadata](metadata/manifests/) · [archive manifests](archive_manifests/) | Storage guidance, dataset inventories and archive documentation |
+| [reports](reports/) · [docs](docs/) | Validation records and project documentation |
+| [notebooks](notebooks/) · [manuscript claims](manuscript_claims/) · [retrospective records](retrospective_records/) | Research record templates and guidance |
 
 ## 5. What belongs in Git
 
